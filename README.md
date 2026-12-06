@@ -1,6 +1,6 @@
 # Region 5 Major Power Outage Forecasts
 
-**Open the dashboard: https://conor-stewart26.github.io/region5_dashboard_nov27/**
+**Open the dashboard: https://conor-stewart26.github.io/region5_dashboard_dec6/**
 (It runs Python in your browser, so the first load takes about 30 seconds.)
 
 An interactive dashboard for my ALY4850 capstone (Northeastern University). It asks a practical question:
